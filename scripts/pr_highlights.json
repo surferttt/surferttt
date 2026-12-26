@@ -1,0 +1,34 @@
+{
+  "merged_highlights": {
+    "zeroclaw-labs/zeroclaw": {
+      "name": "ZeroClaw",
+      "summary": "Single-agent workspace Markdown memory note loading."
+    },
+    "lancedb/lancedb": {
+      "name": "LanceDB",
+      "summary": "Null-score handling in hybrid search and null row ID validation in multi-vector rank fusion."
+    },
+    "comet-ml/opik": {
+      "name": "Opik",
+      "summary": "Trace context (`task_span`) forwarding to callable metrics in combined optimization objectives."
+    },
+    "langgenius/dify": {
+      "name": "Dify",
+      "summary": "Plugin provider construction in credential error handling."
+    }
+  },
+  "repo_display_names": {
+    "zeroclaw-labs/zeroclaw": "ZeroClaw",
+    "lancedb/lancedb": "LanceDB",
+    "comet-ml/opik": "Opik",
+    "langgenius/dify": "Dify",
+    "zhayujie/CowAgent": "CowAgent",
+    "stablyai/orca": "Orca",
+    "HKUDS/LightRAG": "LightRAG",
+    "Graphify-Labs/graphify": "Graphify",
+    "ggml-org/llama.cpp": "llama.cpp",
+    "NousResearch/hermes-agent": "Hermes Agent",
+    "bytedance/deer-flow": "DeerFlow",
+    "infiniflow/ragflow": "RAGFlow"
+  }
+}
