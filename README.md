@@ -13,6 +13,7 @@ Control Engineering graduate student at Huazhong University of Science and Techn
 **Merged contributions**
 
 <!-- MERGED_PRS_START -->
+- **RAGFlow** — Preserve usage and structured output in non-streaming agent responses. ([#24428](https://github.com/infiniflow/ragflow/pull/24428))
 - **CowAgent** — Support addressing multiple teammates in a single message (multi-@). ([#4609](https://github.com/zhayujie/CowAgent/pull/4609))
 - **ZeroClaw** — Single-agent workspace Markdown memory note loading. ([#13510](https://github.com/zeroclaw-labs/zeroclaw/pull/13510))
 - **Opik** — Trace context (`task_span`) forwarding to callable metrics in combined optimization objectives. ([#10343](https://github.com/comet-ml/opik/pull/10343))
@@ -23,7 +24,7 @@ Control Engineering graduate student at Huazhong University of Science and Techn
 **Active proposals**
 
 <!-- ACTIVE_PRS_START -->
-**Agentmemory** ([#2131](https://github.com/rohitg00/agentmemory/pull/2131)) · **ZeroClaw** ([#13670](https://github.com/zeroclaw-labs/zeroclaw/pull/13670)) · **Orca** ([#69280](https://github.com/stablyai/orca/pull/69280)) · **CowAgent** ([#4608](https://github.com/zhayujie/CowAgent/pull/4608)) · **LightRAG** ([#5563](https://github.com/HKUDS/LightRAG/pull/5563), [#5564](https://github.com/HKUDS/LightRAG/pull/5564)) · **Graphify** ([#6267](https://github.com/Graphify-Labs/graphify/pull/6267), [#6268](https://github.com/Graphify-Labs/graphify/pull/6268)) · **llama.cpp** ([#35066](https://github.com/ggml-org/llama.cpp/pull/35066)) · **Hermes Agent** ([#169577](https://github.com/NousResearch/hermes-agent/pull/169577), [#169594](https://github.com/NousResearch/hermes-agent/pull/169594)) · **DeerFlow** ([#9234](https://github.com/bytedance/deer-flow/pull/9234))
+**ZeroClaw** ([#13670](https://github.com/zeroclaw-labs/zeroclaw/pull/13670)) · **Agentmemory** ([#2131](https://github.com/rohitg00/agentmemory/pull/2131)) · **Orca** ([#69280](https://github.com/stablyai/orca/pull/69280)) · **CowAgent** ([#4608](https://github.com/zhayujie/CowAgent/pull/4608)) · **LightRAG** ([#5563](https://github.com/HKUDS/LightRAG/pull/5563), [#5564](https://github.com/HKUDS/LightRAG/pull/5564)) · **Graphify** ([#6267](https://github.com/Graphify-Labs/graphify/pull/6267), [#6268](https://github.com/Graphify-Labs/graphify/pull/6268)) · **llama.cpp** ([#35066](https://github.com/ggml-org/llama.cpp/pull/35066)) · **Hermes Agent** ([#169577](https://github.com/NousResearch/hermes-agent/pull/169577), [#169594](https://github.com/NousResearch/hermes-agent/pull/169594)) · **DeerFlow** ([#9234](https://github.com/bytedance/deer-flow/pull/9234))
 <!-- ACTIVE_PRS_END -->
 
 </td>
