@@ -1,34 +1,63 @@
 {
   "merged_highlights": {
+    "langgenius/dify": {
+      "name": "Dify",
+      "summary": "Plugin provider construction in credential error handling.",
+      "pr_summaries": {
+        "48404": "Plugin provider construction in credential error handling"
+      }
+    },
+    "infiniflow/ragflow": {
+      "name": "RAGFlow",
+      "summary": "Preserve usage and structured output in non-streaming agent responses.",
+      "pr_summaries": {
+        "24428": "Preserve usage and structured output in non-streaming agent responses"
+      }
+    },
+    "zhayujie/CowAgent": {
+      "name": "CowAgent",
+      "summary": "Multi-teammate addressing (`multi-@`) in team chat.",
+      "pr_summaries": {
+        "4609": "Multi-teammate addressing (`multi-@`) in team chat"
+      }
+    },
     "zeroclaw-labs/zeroclaw": {
       "name": "ZeroClaw",
-      "summary": "Single-agent workspace Markdown memory note loading."
-    },
-    "lancedb/lancedb": {
-      "name": "LanceDB",
-      "summary": "Null-score handling in hybrid search and null row ID validation in multi-vector rank fusion."
+      "summary": "Workspace Markdown memory loading & KV-cache-preserving prompt ordering.",
+      "pr_summaries": {
+        "13510": "Workspace Markdown memory loading",
+        "13670": "KV-cache-preserving prompt ordering"
+      }
     },
     "comet-ml/opik": {
       "name": "Opik",
-      "summary": "Trace context (`task_span`) forwarding to callable metrics in combined optimization objectives."
+      "summary": "Forward `task_span` to callable metrics in combined objectives.",
+      "pr_summaries": {
+        "10343": "Forward `task_span` to callable metrics in combined objectives"
+      }
     },
-    "langgenius/dify": {
-      "name": "Dify",
-      "summary": "Plugin provider construction in credential error handling."
+    "lancedb/lancedb": {
+      "name": "LanceDB",
+      "summary": "Hybrid search null-score handling & multi-vector fusion validation.",
+      "pr_summaries": {
+        "5646": "Hybrid search null-score handling",
+        "5647": "multi-vector fusion validation"
+      }
     }
   },
   "repo_display_names": {
-    "zeroclaw-labs/zeroclaw": "ZeroClaw",
-    "lancedb/lancedb": "LanceDB",
-    "comet-ml/opik": "Opik",
     "langgenius/dify": "Dify",
+    "infiniflow/ragflow": "RAGFlow",
     "zhayujie/CowAgent": "CowAgent",
+    "zeroclaw-labs/zeroclaw": "ZeroClaw",
+    "comet-ml/opik": "Opik",
+    "lancedb/lancedb": "LanceDB",
+    "NousResearch/hermes-agent": "Hermes Agent",
     "stablyai/orca": "Orca",
-    "HKUDS/LightRAG": "LightRAG",
     "Graphify-Labs/graphify": "Graphify",
     "ggml-org/llama.cpp": "llama.cpp",
-    "NousResearch/hermes-agent": "Hermes Agent",
     "bytedance/deer-flow": "DeerFlow",
-    "infiniflow/ragflow": "RAGFlow"
+    "HKUDS/LightRAG": "LightRAG",
+    "rohitg00/agentmemory": "Agentmemory"
   }
 }

@@ -40,10 +40,15 @@ jobs:
           git commit -m "chore(profile): sync open-source pull requests"
           git push origin main
 
-  generate-snake:
-    name: Generate Contribution Snake
+  generate-visuals:
+    name: Generate Terminal Card & Contribution Snake
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
       - name: Generate contribution grid snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -52,12 +57,18 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      - name: Generate dual-theme terminal card SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_profile_prs.py --skip-readme --render-card-dir dist
+
       - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
+          keep_files: false
           jekyll: false
-          commit_message: "chore(snake): update contribution grid snake SVGs"
+          commit_message: "chore(visuals): update profile terminal card and snake SVGs"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
